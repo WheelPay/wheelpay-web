@@ -3,6 +3,7 @@ import { FadeUp } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Delete Your Account — WheelPay",
+  alternates: { canonical: "/accountdeletion" },
 };
 
 export default function AccountDeletionPage() {

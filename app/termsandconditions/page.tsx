@@ -3,6 +3,7 @@ import { FadeUp } from "../components/motion";
 
 export const metadata: Metadata = {
   title: "Terms and Conditions — WheelPay",
+  alternates: { canonical: "/termsandconditions" },
 };
 
 const sections = [
