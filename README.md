@@ -13,7 +13,7 @@ WheelPay marketing site (Next.js).
   - `GOOGLE_SERVICE_ACCOUNT_KEY` — the full downloaded service-account JSON, as one value
   - `BOOKING_ACCESS_KEY` — the shared-secret key gating the page
   - `SLACK_WEBHOOK_URL` — optional; posts a Slack message on every booking as a tripwire. No-ops silently if unset.
-- Send Kevin the link `https://wheelpay-web.vercel.app/book` (or the production domain once wheelpay.com is cut over) — a redirect (`next.config.ts`) to `/partner-booking?key=<BOOKING_ACCESS_KEY>`. Rebuild-and-redeploy if `BOOKING_ACCESS_KEY` ever changes, since the redirect destination is baked in at build time.
+- Send Kevin the site's `/book` link — a redirect (`next.config.ts`) to `/partner-booking?key=<BOOKING_ACCESS_KEY>`. Rebuild-and-redeploy if `BOOKING_ACCESS_KEY` ever changes, since the redirect destination is baked in at build time.
 - Logic lives in `lib/google-calendar.ts` (service account auth + slot generation, 30-min slots / 9-5 ET weekdays / 3 weeks out, auto-generates a Google Meet link per booking, adds `kevin@wheelpay.com` and `winston@wheelpay.com` as optional attendees — these two are fine to keep in source, they're business addresses, not personal ones) and `lib/booking-auth.ts` (key check).
 - `lib/slack-notify.ts` posts the Slack notification via `SLACK_WEBHOOK_URL`.
-- **The aheadmedia.net copy stays live in parallel until this site goes live on wheelpay.com** — do not remove `app/partner-booking/`, `app/api/booking/`, or the `/book` redirect from the aheadmedia repo until Nathan confirms the cutover.
+- wheelpay.com went live on this site 2026-08-19. The `/book` page on aheadmedia.net is now a separate, public feature of that site, not a leftover copy of this one.
