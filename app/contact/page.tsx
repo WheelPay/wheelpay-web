@@ -4,6 +4,7 @@ import ContactForm from "../components/ContactForm";
 
 export const metadata: Metadata = {
   title: "Book a Demo — WheelPay",
+  alternates: { canonical: "/contact" },
   description:
     "Tell us about your studio and book a personal walkthrough of WheelPay — zero monthly fees, zero setup costs.",
 };
